@@ -4,11 +4,8 @@ Bem-vindo(a) ao meu perfil do GitHub! Sou estudante de **Ciência de Dados e Int
 
 ## 👨‍💻 Sobre mim:
 
-* 🔭 Atualmente focado(a) em desenvolver projetos práticos de Data Science.
 * 🌱 Aprofundando meus conhecimentos na stack de dados com Python.
 * 🎓 Graduando(a) em Ciência de Dados e Inteligência Artificial pela UFPB.
-* 💡 Tenho facilidade em transformar análises complexas em dashboards interativos e aplicações web acessíveis.
-* 📫 Como me encontrar: [Seu LinkedIn](link_do_seu_linkedin) | [Seu E-mail](mailto:seu_email@email.com)
 
 ---
 
