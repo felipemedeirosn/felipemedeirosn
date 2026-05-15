@@ -5,7 +5,7 @@ Bem-vindo(a) ao meu perfil do GitHub! Sou estudante de **Ciência de Dados e Int
 ## 👨‍💻 Sobre mim:
 
 * 🌱 Aprofundando meus conhecimentos na stack de dados com Python.
-* 🎓 Graduando(a) em Ciência de Dados e Inteligência Artificial pela UFPB.
+* 🎓 Graduando em Ciência de Dados e Inteligência Artificial pela UFPB.
 
 ---
 
